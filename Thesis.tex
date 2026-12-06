@@ -205,19 +205,11 @@
 \begin{abstract}
 \addcontentsline{toc}{subsection}{Περίληψη}
 \normalsize
-Η παρούσα διπλωματική εργασία παρουσιάζει το σχεδιασμό, την υλοποίηση και την πειραματική αξιολόγηση του HorusAccess, ενός μη επεμβατικού συστήματος Υποστηρικτικής Αλληλεπίδρασης Ανθρώπου-Υπολογιστή (HCI). Το σύστημα αναπτύχθηκε για να παρέχει πλήρη ψηφιακή προσβασιμότητα σε άτομα με σοβαρές κινητικές αναπηρίες στα άνω άκρα, καθιστώντας δυνατή την οδήγηση του κέρσορα και την εκτέλεση εντολών χωρίς τη χρήση παραδοσιακών συσκευών εισόδου (πληκτρολόγιο, ποντίκι).
+Η παρούσα διπλωματική εργασία παρουσιάζει τον σχεδιασμό, την υλοποίηση και την αξιολόγηση του HorusAccess, ενός μη επεμβατικού συστήματος υποστηρικτικής αλληλεπίδρασης ανθρώπου-υπολογιστή (HCI) για άτομα με σοβαρές κινητικές αναπηρίες στα άνω άκρα. Χρησιμοποιώντας αποκλειστικά μια κοινή κάμερα Web, Υπολογιστική Όραση και μεγάλα γλωσσικά μοντέλα, το σύστημα επιτρέπει τον έλεγχο του κέρσορα και την εκτέλεση εντολών χωρίς παραδοσιακές συσκευές εισόδου.
 
-Η τεχνολογική αρχιτεκτονική του HorusAccess βασίζεται στη συνδυαστική αξιοποίηση της Υπολογιστικής Όρασης (Computer Vision) και της Τεχνητής Νοημοσύνης (AI), χρησιμοποιώντας αποκλειστικά μια κοινή, εμπορικά διαθέσιμη κάμερα Web. Μέσω του πλαισίου MediaPipe Face Mesh, το σύστημα εξάγει 478 τρισδιάστατα χαρακτηριστικά σημεία προσώπου σε πραγματικό χρόνο. Η χωρική μετατόπιση της άκρης της μύτης μεταφράζεται σε ακριβή κίνηση του κέρσορα στην οθόνη, ενώ η ενσωμάτωση αλγορίθμων εξμάλυνσης (Moving Average Filters) και μη γραμμικής κλιμάκωσης εξαλείφει το ακούσιο τρέμουλο (jittering).
+Μέσω του MediaPipe Face Mesh εξάγονται σε πραγματικό χρόνο 478 τρισδιάστατα χαρακτηριστικά σημεία προσώπου. Η κίνηση της άκρης της μύτης καθοδηγεί τον κέρσορα, με φίλτρα κινητού μέσου όρου και μη γραμμική κλιμάκωση να περιορίζουν το τρέμουλο, ενώ οι δείκτες EAR και MOR σε συνδυασμό με χρονικά κατώφλια αναγνωρίζουν εκούσιες εκφράσεις για κλικ χωρίς ακούσιες ενεργοποιήσεις. Η διεπαφή χρήστη αναπτύχθηκε με CustomTkinter σε σκοτεινό θέμα, ακολουθώντας αρχές προσβασιμότητας και τον Νόμο του Fitts.
 
-Η εκτέλεση ενεργειών αλληλεπίδρασης (αριστερό, δεξί και διπλό κλικ)
- επιτυγχάνεται μέσω της αναγνώρισης εκούσιων εκφράσεων προσώπου, με τη χρήση των μορφολογικών δεικτών Eye Aspect Ratio (EAR)
-  και Mouth Open Ratio (MOR). Παράλληλα, η εισαγωγή μηχανισμών χρονικού κατωφλίου (Temporal Thresholding) 
-  αποτρέπει τις λανθασμένες ενεργοποιήσεις από ακούσιες συσπάσεις. 
-Η γραφική διεπαφή (GUI) υλοποιήθηκε με τη βιβλιοθήκη CustomTkinter σε σκοτεινό θέμα (Dark Mode), 
-τηρώντας τις αρχές καθολικής προσβασιμότητας και του Νόμου του Fitts. Τα αποτελέσματα της αξιολόγησης απέδειξαν ότι το
- HorusAccess επιτυγχάνει υψηλή ακρίβεια στο επίπεδο του εικονοστοιχείου, χαμηλή υπολογιστική υστέρηση (<50~ms) και σταθερό 
- ρυθμό επεξεργασίας (>30~FPS). Το σύστημα προσφέρει μια χαμηλού κόστους, αυτόνομη και ξεκούραστη λύση, γεφυρώνοντας αποτελεσματικά
-  το ψηφιακό χάσμα για τα άτομα με αναπηρία.
+Στην αξιολόγηση, το HorusAccess πέτυχε υψηλή ακρίβεια, υστέρηση κάτω από 50 ms και ρυθμό άνω των 30 FPS, προσφέροντας μια προσιτή και ξεκούραστη λύση ψηφιακής προσβασιμότητας. Τέλος, παρουσιάζεται η αξιολόγηση εμπειρίας χρήστη μέσω UEQS και οι μελλοντικές επεκτάσεις της εφαρμογής.
 \end{abstract}
 
 \clearpage
@@ -233,21 +225,11 @@
 \begin{abstract}
 \addcontentsline{toc}{subsection}{Abstract}
 \normalsize
-This diploma thesis presents the design, implementation, and experimental evaluation of HorusAccess, 
-an innovative, non-invasive Assistive Human-Computer Interaction (HCI) system. The system was developed to
- provide full digital accessibility to individuals with severe motor disabilities in the upper limbs, enabling complete cursor 
- control and command execution without the use of traditional input devices (keyboard, mouse).The technical architecture of 
- HorusAccess relies on the combined utilization of Computer Vision and Artificial Intelligence (AI), operating exclusively
-  via a standard, commercially available web camera. Through the MediaPipe Face Mesh framework, the system extracts $478$ 
-  three-dimensional facial landmarks in real time. The spatial displacement of the tip of the nose is mapped to precise cursor
-   movement on the screen, while the integration of smoothing algorithms (Moving Average Filters) and non-linear scaling 
-eliminates involuntary jittering.The execution of interaction events (left, right, and double click) is achieved through 
-the recognition of intentional facial expressions, using the morphological metrics Eye Aspect Ratio (EAR) and Mouth Open Ratio
- (MOR). Concurrently, temporal thresholding mechanisms prevent false activations triggered by involuntary facial spasms. 
-The Graphical User Interface (GUI) was implemented using the CustomTkinter library in Dark Mode, adhering strictly to universal accessibility guidelines and Fitts’s Law.
- Experimental results demonstrated that HorusAccess achieves high pixel-level accuracy, low processing latency ($<50 \text{ ms}$), and a stable frame rate ($>30 \text{ FPS}$). 
- Overall, the system provides a low-cost, autonomous, and comfortable solution,
-  effectively bridging the digital divide for people with disabilities.
+This thesis presents the design, implementation, and evaluation of HorusAccess, a non-invasive Assistive Human-Computer Interaction (HCI) system for individuals with severe upper-limb motor disabilities. Using solely a standard webcam, Computer Vision, and large language models, the system enables cursor control and command execution without traditional input devices.
+
+Through MediaPipe Face Mesh, 478 3D facial landmarks are extracted in real time. Nose-tip movement guides the cursor, with moving average filters and non-linear scaling reducing jitter, while EAR and MOR metrics combined with temporal thresholds recognize voluntary facial expressions for clicks without accidental activations. The user interface was developed with CustomTkinter in dark mode, following accessibility principles and Fitts's Law.
+
+In evaluation, HorusAccess achieved high accuracy, latency under 50 ms, and a frame rate above 30 FPS, offering an accessible and low-fatigue digital accessibility solution. Finally, user experience evaluation via UEQS and future extensions of the application are presented.
 \end{abstract}
 
 \clearpage
