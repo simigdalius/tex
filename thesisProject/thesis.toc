@@ -60,43 +60,43 @@
 \contentsline {subsubsection}{\numberline {4.4.3}Σχεδιασμός Ειδικών Λειτουργιών και Εισαγωγής Κειμένου}{39}{}%
 \contentsline {subsubsection}{\numberline {4.4.4}Ορισμός και Περιγραφή Χειρονομιών και Εκφράσεων}{40}{}%
 \contentsline {subsection}{\numberline {4.5}Αξιολόγηση Ποσοστού Επιτυχίας Χειρονομιών σε Συνθήκες Φωτισμού}{41}{}%
-\contentsline {subsection}{\numberline {4.6}Σύνοψη Κεφαλαίου}{46}{}%
-\contentsline {section}{\numberline {5}Υλοποίηση του Λογισμικού}{47}{}%
-\contentsline {subsection}{\numberline {5.1}Εισαγωγή}{47}{}%
-\contentsline {subsection}{\numberline {5.2}Περιβάλλον Ανάπτυξης και Βιβλιοθήκες}{47}{}%
-\contentsline {subsubsection}{\numberline {5.2.1}Προαπαιτούμενα Συστήματος και Εργαλεία}{47}{}%
-\contentsline {subsubsection}{\numberline {5.2.2}Βασικές Εξαρτήσεις και Βιβλιοθήκες}{48}{}%
-\contentsline {subsubsection}{\numberline {5.2.3}Ενσωμάτωση Τοπικού LLM (Horus AI)}{48}{}%
-\contentsline {subsection}{\numberline {5.3}Αρχιτεκτονική και δομή κώδικα }{50}{}%
-\contentsline {subsubsection}{\numberline {5.3.1}Οργάνωση Πακέτων}{50}{}%
-\contentsline {subsubsection}{\numberline {5.3.2}Διαχείριση Κινήσεων και Περιφερειακών}{51}{}%
-\contentsline {subsubsection}{\numberline {5.3.3}Horus AI εντοπισμός παιχνιδιών}{57}{}%
-\contentsline {subsection}{\numberline {5.4}Διεπαφή Χρήστη και Διαχείριση Συσκευών (\texttt {gui/main.py})}{59}{}%
-\contentsline {subsection}{\numberline {5.5}Διαχείριση Δεδομένων και Αποθήκευση}{64}{}%
-\contentsline {subsection}{\numberline {5.6}Σχήμα Βάσης Δεδομένων SQLite}{65}{}%
-\contentsline {subsubsection}{\numberline {5.6.1}Συστήματα Προφίλ και Διατήρηση Δεδομένων}{66}{}%
-\contentsline {subsection}{\numberline {5.7}Περιορισμοί Συστήματος και Ειδικές Περιπτώσεις}{68}{}%
-\contentsline {subsubsection}{\numberline {5.7.1}Περιορισμοί Συνθετικής Εισόδου ανά Λειτουργικό}{68}{}%
-\contentsline {subsubsection}{\numberline {5.7.2}Συμπεριφορά σε Wayland / XWayland}{68}{}%
-\contentsline {subsection}{\numberline {5.8}Αντιμετώπιση Προκλήσεων και Σφάλματα Κώδικα (Bug Tracking)}{69}{}%
-\contentsline {subsubsection}{\numberline {5.8.1}Κατηγοριοποίηση και Σοβαρότητα Σφαλμάτων}{69}{}%
-\contentsline {subsubsection}{\numberline {5.8.2}Σημαντικότερες Κατηγορίες Σφαλμάτων και Λύσεις}{69}{}%
-\contentsline {subsection}{\numberline {5.9}Σύνοψη Κεφαλαίου}{70}{}%
-\contentsline {section}{\numberline {6}Αξιολόγηση Εφαρμογής}{72}{}%
-\contentsline {subsection}{\numberline {6.1}Εισαγωγή}{72}{}%
-\contentsline {subsection}{\numberline {6.2}Στόχοι Αξιολόγησης}{72}{}%
-\contentsline {subsection}{\numberline {6.3}Μεθοδολογία}{72}{}%
-\contentsline {subsection}{\numberline {6.4}Αποτελέσματα}{73}{}%
-\contentsline {subsubsection}{\numberline {6.4.1}Δημογραφικά χαρακτηριστικά}{73}{}%
-\contentsline {subsubsection}{\numberline {6.4.2}Τεχνολογική εξοικείωση και προσβασιμότητα}{75}{}%
-\contentsline {subsubsection}{\numberline {6.4.3}Αποτελέσματα ερωτηματολογίου UEQ-S}{77}{}%
-\contentsline {subsubsection}{\numberline {6.4.4}Παρατηρήσεις και προτάσεις βελτίωσης}{84}{}%
-\contentsline {subsubsection}{\numberline {6.4.5}Συνοπτική στατιστική ανάλυση UEQ-S}{84}{}%
-\contentsline {subsubsection}{\numberline {6.4.6}Σύγκριση με το UEQ-S Benchmark}{86}{}%
-\contentsline {subsection}{\numberline {6.5}Σύνοψη Κεφαλαίου}{86}{}%
-\contentsline {section}{\numberline {7}Συμπεράσματα και Μελλοντικές Προεκτάσεις}{88}{}%
-\contentsline {subsection}{\numberline {7.1}Σύνοψη Εργασίας και Βασικά Συμπεράσματα}{88}{}%
-\contentsline {subsection}{\numberline {7.2}Περιορισμοί του συστήματος}{89}{}%
-\contentsline {subsection}{\numberline {7.3}Προτάσεις και Μελλοντική Εξέλιξη}{90}{}%
+\contentsline {subsection}{\numberline {4.6}Σύνοψη Κεφαλαίου}{47}{}%
+\contentsline {section}{\numberline {5}Υλοποίηση του Λογισμικού}{48}{}%
+\contentsline {subsection}{\numberline {5.1}Εισαγωγή}{48}{}%
+\contentsline {subsection}{\numberline {5.2}Περιβάλλον Ανάπτυξης και Βιβλιοθήκες}{48}{}%
+\contentsline {subsubsection}{\numberline {5.2.1}Προαπαιτούμενα Συστήματος και Εργαλεία}{48}{}%
+\contentsline {subsubsection}{\numberline {5.2.2}Βασικές Εξαρτήσεις και Βιβλιοθήκες}{49}{}%
+\contentsline {subsubsection}{\numberline {5.2.3}Ενσωμάτωση Τοπικού LLM (Horus AI)}{49}{}%
+\contentsline {subsection}{\numberline {5.3}Αρχιτεκτονική και δομή κώδικα }{51}{}%
+\contentsline {subsubsection}{\numberline {5.3.1}Οργάνωση Πακέτων}{51}{}%
+\contentsline {subsubsection}{\numberline {5.3.2}Διαχείριση Κινήσεων και Περιφερειακών}{52}{}%
+\contentsline {subsubsection}{\numberline {5.3.3}Horus AI εντοπισμός παιχνιδιών}{58}{}%
+\contentsline {subsection}{\numberline {5.4}Διεπαφή Χρήστη και Διαχείριση Συσκευών (\texttt {gui/main.py})}{60}{}%
+\contentsline {subsection}{\numberline {5.5}Διαχείριση Δεδομένων και Αποθήκευση}{65}{}%
+\contentsline {subsection}{\numberline {5.6}Σχήμα Βάσης Δεδομένων SQLite}{66}{}%
+\contentsline {subsubsection}{\numberline {5.6.1}Συστήματα Προφίλ και Διατήρηση Δεδομένων}{67}{}%
+\contentsline {subsection}{\numberline {5.7}Περιορισμοί Συστήματος και Ειδικές Περιπτώσεις}{69}{}%
+\contentsline {subsubsection}{\numberline {5.7.1}Περιορισμοί Συνθετικής Εισόδου ανά Λειτουργικό}{69}{}%
+\contentsline {subsubsection}{\numberline {5.7.2}Συμπεριφορά σε Wayland / XWayland}{69}{}%
+\contentsline {subsection}{\numberline {5.8}Αντιμετώπιση Προκλήσεων και Σφάλματα Κώδικα (Bug Tracking)}{70}{}%
+\contentsline {subsubsection}{\numberline {5.8.1}Κατηγοριοποίηση και Σοβαρότητα Σφαλμάτων}{70}{}%
+\contentsline {subsubsection}{\numberline {5.8.2}Σημαντικότερες Κατηγορίες Σφαλμάτων και Λύσεις}{70}{}%
+\contentsline {subsection}{\numberline {5.9}Σύνοψη Κεφαλαίου}{71}{}%
+\contentsline {section}{\numberline {6}Αξιολόγηση Εφαρμογής}{73}{}%
+\contentsline {subsection}{\numberline {6.1}Εισαγωγή}{73}{}%
+\contentsline {subsection}{\numberline {6.2}Στόχοι Αξιολόγησης}{73}{}%
+\contentsline {subsection}{\numberline {6.3}Μεθοδολογία}{73}{}%
+\contentsline {subsection}{\numberline {6.4}Αποτελέσματα}{74}{}%
+\contentsline {subsubsection}{\numberline {6.4.1}Δημογραφικά χαρακτηριστικά}{74}{}%
+\contentsline {subsubsection}{\numberline {6.4.2}Τεχνολογική εξοικείωση και προσβασιμότητα}{76}{}%
+\contentsline {subsubsection}{\numberline {6.4.3}Αποτελέσματα ερωτηματολογίου UEQ-S}{78}{}%
+\contentsline {subsubsection}{\numberline {6.4.4}Παρατηρήσεις και προτάσεις βελτίωσης}{85}{}%
+\contentsline {subsubsection}{\numberline {6.4.5}Συνοπτική στατιστική ανάλυση UEQ-S}{85}{}%
+\contentsline {subsubsection}{\numberline {6.4.6}Σύγκριση με το UEQ-S Benchmark}{87}{}%
+\contentsline {subsection}{\numberline {6.5}Σύνοψη Κεφαλαίου}{87}{}%
+\contentsline {section}{\numberline {7}Συμπεράσματα και Μελλοντικές Προεκτάσεις}{89}{}%
+\contentsline {subsection}{\numberline {7.1}Σύνοψη Εργασίας και Βασικά Συμπεράσματα}{89}{}%
+\contentsline {subsection}{\numberline {7.2}Περιορισμοί του συστήματος}{90}{}%
+\contentsline {subsection}{\numberline {7.3}Προτάσεις και Μελλοντική Εξέλιξη}{91}{}%
 \xpg@aux {}{greek}
-\contentsline {section}{Βιβλιογραφία}{92}{}%
+\contentsline {section}{Βιβλιογραφία}{93}{}%

@@ -23,26 +23,26 @@
 \contentsline {figure}{\numberline {4.7}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Ποσοστό επιτυχίας αναγνώρισης ανά χειρονομία σε συνθήκες \textbf {Κλειστού Φωτός}.}}{43}{}%
 \contentsline {figure}{\numberline {4.8}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces \textbf {Συνολικό ποσοστό επιτυχίας (\%)} αναγνώρισης ανά χειρονομία.}}{44}{}%
 \contentsline {figure}{\numberline {4.9}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Επίδραση της χρήσης γυαλιών στην αναγνώριση της κίνησης \textenglish {eyebrows\_up}.}}{45}{}%
-\contentsline {figure}{\numberline {5.1}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα αλληλεπίδρασης και ροής δεδομένων μεταξύ των βασικών υποσυστημάτων.}}{49}{}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Αρχιτεκτονική ροής δεδομένων ενσωμάτωσης του LLM στο HorusAccess.}}{58}{}%
-\contentsline {figure}{\numberline {5.3}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Το κεντρικό περιβάλλον χρήστη (UI) του HorusAccess.}}{60}{}%
-\contentsline {figure}{\numberline {5.4}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διαχείριση και επισκόπηση προφίλ.}}{61}{}%
-\contentsline {figure}{\numberline {5.5}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Εισαγωγή κίνησης και αντιστοίχιση πλήκτρου.}}{62}{}%
-\contentsline {figure}{\numberline {5.6}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Εισαγωγή κίνησης και αντιστοίχιση πλήκτρου.}}{62}{}%
-\contentsline {figure}{\numberline {5.7}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Επιλογή εγκατεστημένου παιχνιδιού στο Horus AI.}}{63}{}%
-\contentsline {figure}{\numberline {5.8}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Μήνυμα πρότασης αλγορίθμου Horus AI.}}{64}{}%
-\contentsline {figure}{\numberline {6.1}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα αποτελεσμάτων στην ερώτηση «Σε ποια ηλικιακή ομάδα ανήκετε;»}}{74}{}%
-\contentsline {figure}{\numberline {6.2}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων ερώτησης προσδιορισμού του φύλου των συμμετεχόντων}}{74}{}%
-\contentsline {figure}{\numberline {6.3}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων σχετικά με το επίπεδο σπουδών των συμμετεχόντων}}{75}{}%
-\contentsline {figure}{\numberline {6.4}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση: «Έχετε χρησιμοποιήσει στο παρελθόν παρόμοιες εφαρμογές ελέγχου προσβασιμότητας;»}}{75}{}%
-\contentsline {figure}{\numberline {6.5}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση σχετικά με τη σαφήνεια των οδηγιών της εφαρμογής}}{76}{}%
-\contentsline {figure}{\numberline {6.6}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση σχετικά με την ευκολία του εναλλακτικού χειρισμού}}{76}{}%
-\contentsline {figure}{\numberline {6.7}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.7: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Βαρετή – Συναρπαστική»}}{77}{}%
-\contentsline {figure}{\numberline {6.8}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.8: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Αδιάφορη – Ενδιαφέρουσα»}}{78}{}%
-\contentsline {figure}{\numberline {6.9}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.9: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Συμβατική – Εφευρετική»}}{79}{}%
-\contentsline {figure}{\numberline {6.10}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.10: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Παρεμποδιστική – Υποστηρικτική»}}{80}{}%
-\contentsline {figure}{\numberline {6.11}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.11: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Περίπλοκη – Εύκολη»}}{81}{}%
-\contentsline {figure}{\numberline {6.12}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.12: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Συνηθισμένη – Πρωτοπόρα»}}{82}{}%
-\contentsline {figure}{\numberline {6.13}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.13: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Ανεπαρκής – Επαρκής»}}{83}{}%
-\contentsline {figure}{\numberline {6.14}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.14: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος « Μπερδεμένη-Σαφής »}}{84}{}%
-\contentsline {figure}{\numberline {6.15}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα σύγκρισης αποτελεσμάτων UEQ-S με το UEQ Benchmark}}{86}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα αλληλεπίδρασης και ροής δεδομένων μεταξύ των βασικών υποσυστημάτων.}}{50}{}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Αρχιτεκτονική ροής δεδομένων ενσωμάτωσης του LLM στο HorusAccess.}}{59}{}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Το κεντρικό περιβάλλον χρήστη (UI) του HorusAccess.}}{61}{}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διαχείριση και επισκόπηση προφίλ.}}{62}{}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Εισαγωγή κίνησης και αντιστοίχιση πλήκτρου.}}{63}{}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Εισαγωγή κίνησης και αντιστοίχιση πλήκτρου.}}{63}{}%
+\contentsline {figure}{\numberline {5.7}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Επιλογή εγκατεστημένου παιχνιδιού στο Horus AI.}}{64}{}%
+\contentsline {figure}{\numberline {5.8}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Μήνυμα πρότασης αλγορίθμου Horus AI.}}{65}{}%
+\contentsline {figure}{\numberline {6.1}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα αποτελεσμάτων στην ερώτηση «Σε ποια ηλικιακή ομάδα ανήκετε;»}}{75}{}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων ερώτησης προσδιορισμού του φύλου των συμμετεχόντων}}{75}{}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων σχετικά με το επίπεδο σπουδών των συμμετεχόντων}}{76}{}%
+\contentsline {figure}{\numberline {6.4}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση: «Έχετε χρησιμοποιήσει στο παρελθόν παρόμοιες εφαρμογές ελέγχου προσβασιμότητας;»}}{76}{}%
+\contentsline {figure}{\numberline {6.5}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση σχετικά με τη σαφήνεια των οδηγιών της εφαρμογής}}{77}{}%
+\contentsline {figure}{\numberline {6.6}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα απαντήσεων στην ερώτηση σχετικά με την ευκολία του εναλλακτικού χειρισμού}}{77}{}%
+\contentsline {figure}{\numberline {6.7}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.7: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Βαρετή – Συναρπαστική»}}{78}{}%
+\contentsline {figure}{\numberline {6.8}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.8: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Αδιάφορη – Ενδιαφέρουσα»}}{79}{}%
+\contentsline {figure}{\numberline {6.9}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.9: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Συμβατική – Εφευρετική»}}{80}{}%
+\contentsline {figure}{\numberline {6.10}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.10: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Παρεμποδιστική – Υποστηρικτική»}}{81}{}%
+\contentsline {figure}{\numberline {6.11}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.11: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Περίπλοκη – Εύκολη»}}{82}{}%
+\contentsline {figure}{\numberline {6.12}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.12: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Συνηθισμένη – Πρωτοπόρα»}}{83}{}%
+\contentsline {figure}{\numberline {6.13}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.13: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος «Ανεπαρκής – Επαρκής»}}{84}{}%
+\contentsline {figure}{\numberline {6.14}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Σχήμα 6.14: Αποτελέσματα αξιολόγησης εφαρμογής ως προς το ζεύγος « Μπερδεμένη-Σαφής »}}{85}{}%
+\contentsline {figure}{\numberline {6.15}{\ignorespaces \texorpdfstring {\xpg@aux {}{greek}}{}\ignorespaces Διάγραμμα σύγκρισης αποτελεσμάτων UEQ-S με το UEQ Benchmark}}{87}{}%

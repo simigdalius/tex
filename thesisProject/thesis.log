@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.21)  7 DEC 2026 15:56
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.21)  7 DEC 2026 19:53
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1674,31 +1674,32 @@ Package pgfplots info on input line 2056: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
 Package pgfplots info on input line 2092: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
+ [42] [43] [44]
 
+LaTeX Warning: Reference `fig:gesture_success_chart' on page 45 undefined on in
+put line 2106.
 
-LaTeX Warning: Reference `fig:gesture_success_chart' on page 42 undefined on in
-put line 2105.
-
-[42] [43] [44]
-Package pgfplots info on input line 2167: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 2169: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
- [45] [46
+[45
+
+] [46] [47
 
 ]
-Overfull \hbox (4.0919pt too wide) in paragraph at lines 2215--2220
+Overfull \hbox (4.0919pt too wide) in paragraph at lines 2217--2222
 []\TU/TimesNewRoman(1)/m/n/10.95 Επιπλέον, στο κεφάλαιο αυτό αναλύεται η δομή α
 ποθήκευσης δεδομένων μέσω της τοπικής βάσης []\TU/TimesNewRoman(0)/m/n/10.95 SQ
 Lite[]\TU/TimesNewRoman(1)/m/n/10.95 ,
  []
 
-[47
+[48
 
-] [48] [49]
-Underfull \hbox (badness 10000) in paragraph at lines 2303--2303
+] [49] [50]
+Underfull \hbox (badness 10000) in paragraph at lines 2305--2305
 []|\TU/TimesNewRoman(1)/m/n/10 Διαχείριση δείκτη και εστίασης σε περιβάλλοντα
  []
 
-[50
+[51
 
 ]
 Missing character: There is no 😮 in font Courier New/OT:script=grek;language=df
@@ -1710,7 +1711,7 @@ lt;!
 Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (57.29904pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (57.29904pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "left_eye_blink", "Αριστερό Βλέφαρο 👁️", 
 "Αριστερό Βλέφαρο", "below", 0.012,[] 
  []
@@ -1720,12 +1721,12 @@ lt;!
 Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (11.30159pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (11.30159pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "right_eye_blink", "Δεξί Βλέφαρο 👁️", "Δε
 ξί Βλέφαρο", "below", 0.012,[] 
  []
 
-[51]
+[52]
 Missing character: There is no 😲 in font Courier New/OT:script=grek;language=df
 lt;!
 Missing character: There is no 😠 in font Courier New/OT:script=grek;language=df
@@ -1737,7 +1738,7 @@ lt;!
 Missing character: There is no 😗 in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (39.77618pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (39.77618pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "lips_pucker", "Χείλη Μπροστά (O) 😗", "Χε
 ίλη Μπροστά (O)", "above", 0.28,[] 
  []
@@ -1745,7 +1746,7 @@ Overfull \hbox (39.77618pt too wide) in paragraph at lines 2394--2394
 Missing character: There is no 🐽 in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (11.30157pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (11.30157pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "nose_scrunch", "Σούφρωμα Μύτης 🐽", "Σούφ
 ρωμα Μύτης", "below", 0.07,[] 
  []
@@ -1753,7 +1754,7 @@ Overfull \hbox (11.30157pt too wide) in paragraph at lines 2394--2394
 Missing character: There is no 😤 in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (37.58583pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (37.58583pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "cheek_puff", "Φούσκωμα Μάγουλων 😤", "Φού
 σκωμα Μάγουλων", "above", 0.15,[] 
  []
@@ -1771,7 +1772,7 @@ lt;!
 Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
 lt;!
 
-Overfull \hbox (4.7305pt too wide) in paragraph at lines 2394--2394
+Overfull \hbox (4.7305pt too wide) in paragraph at lines 2396--2396
 []        \TU/CourierNew(1)/m/n/10.95 "head_left", "Κεφάλι Αριστερά ⬅️", "Κεφάλ
 ι Αριστερά", "above", 0.06,[] 
  []
@@ -1782,14 +1783,14 @@ Missing character: There is no ️ in font Courier New/OT:script=grek;language=d
 lt;!
 Missing character: There is no 🔄 in font Courier New/OT:script=grek;language=df
 lt;!
-[52] [53]
-Overfull \hbox (68.25089pt too wide) in paragraph at lines 2470--2470
+[53] [54]
+Overfull \hbox (68.25089pt too wide) in paragraph at lines 2472--2472
 []    \TU/CourierNew(1)/m/n/10.95 HEAD_METRICS = ("head_up", "head_down", "head
 _left", "head_right", "head_roll")[] 
  []
 
-[54] [55]
-Overfull \hbox (18.07785pt too wide) in paragraph at lines 2545--2546
+[55] [56]
+Overfull \hbox (18.07785pt too wide) in paragraph at lines 2547--2548
 []\TU/TimesNewRoman(1)/m/n/10.95 Τις προτροπές του συστήματος τεχνητής νοημοσύν
 ης ([]\TU/TimesNewRoman(0)/m/n/10.95 AI prompt[]\TU/TimesNewRoman(1)/m/n/10.95 
 , μέσω του \TU/CourierNew(1)/m/n/10.95 AVAILABLE_MOTIONS\TU/TimesNewRoman(1)/m/
@@ -1797,7 +1798,7 @@ n/10.95 ).
  []
 
 
-Overfull \hbox (55.14012pt too wide) in paragraph at lines 2546--2547
+Overfull \hbox (55.14012pt too wide) in paragraph at lines 2548--2549
 []\TU/TimesNewRoman(1)/m/n/10.95 Τις προκαθορισμένες τιμές κατωφλίων ενεργοποίη
 σης ([]\TU/TimesNewRoman(0)/m/n/10.95 threshold defaults[]\TU/TimesNewRoman(1)/
 m/n/10.95 , μέσω του \TU/CourierNew(1)/m/n/10.95 default_threshold\TU/TimesNewR
@@ -1805,7 +1806,7 @@ oman(1)/m/n/10.95 ).
  []
 
 
-Overfull \hbox (10.26442pt too wide) in paragraph at lines 2550--2551
+Overfull \hbox (10.26442pt too wide) in paragraph at lines 2552--2553
 []\TU/TimesNewRoman(1)/m/n/10.95 Οι παραμέτροι αυτοί συνδέονται μέσω της δομής 
 []\TU/TimesNewRoman(0)/m/n/10.95 active_mappings []\TU/TimesNewRoman(1)/m/n/10.
 95 (\TU/CourierNew(1)/m/n/10.95 {motion: {key, threshold}}\TU/TimesNewRoman(1)/
@@ -1813,30 +1814,30 @@ m/n/10.95 ),
  []
 
 
-Overfull \hbox (3.06973pt too wide) in paragraph at lines 2554--2557
+Overfull \hbox (3.06973pt too wide) in paragraph at lines 2556--2559
 \TU/TimesNewRoman(1)/m/n/10.95 Οι χειροκίνητοι επεξεργαστές προστατεύουν την υφ
 ιστάμενη αντιστοίχιση του αριστερού κλικ ([]\TU/TimesNewRoman(0)/m/n/10.95 left
 _click[]\TU/TimesNewRoman(1)/m/n/10.95 )
  []
 
-[56] [57]
-Overfull \hbox (66.06052pt too wide) in paragraph at lines 2617--2617
+[57] [58]
+Overfull \hbox (66.06052pt too wide) in paragraph at lines 2619--2619
 []    \TU/CourierNew(1)/m/n/10.95 if lowered in LAUNCHER_NAMES or os.path.split
 ext(lowered)[0] in LAUNCHER_NAMES:[] 
  []
 
-[58]
-Overfull \hbox (30.20778pt too wide) in paragraph at lines 2648--2650
+[59]
+Overfull \hbox (30.20778pt too wide) in paragraph at lines 2650--2652
 \TU/TimesNewRoman(1)/m/n/10.95 και ρυθμίζει το κεντρικό σύστημα πλέγματος ([]\T
 U/TimesNewRoman(0)/m/n/10.95 Grid Layout[]\TU/TimesNewRoman(1)/m/n/10.95 ). Με 
 τη χρήση της \TU/CourierNew(1)/m/n/10.95 grid_columnconfigure(1,
  []
 
-[59]
+[60]
 File: basicui.png Graphic file (type bmp)
 <basicui.png>
- [60]
-Overfull \hbox (54.91302pt too wide) in paragraph at lines 2678--2680
+ [61]
+Overfull \hbox (54.91302pt too wide) in paragraph at lines 2680--2682
 \TU/TimesNewRoman(1)/m/n/10.95 ανάγκη επαναρύθμισης των επιλογών σε κάθε αλλαγή
  παιχνιδιού. Μέσω του παραθύρου \TU/CourierNew(1)/m/n/10.95 ProfileReviewWindow
 \TU/TimesNewRoman(1)/m/n/10.95 ,
@@ -1846,22 +1847,22 @@ File: profile.png Graphic file (type bmp)
 <profile.png>
 File: eisagwghKinhshs.png Graphic file (type bmp)
 <eisagwghKinhshs.png>
-[61]
+[62]
 File: eisagwghKinhshsEpilogh.png Graphic file (type bmp)
 <eisagwghKinhshsEpilogh.png>
- [62]
+ [63]
 File: horusAi.png Graphic file (type bmp)
 <horusAi.png>
 File: horusAifinal.png Graphic file (type bmp)
 <horusAifinal.png>
- [63] [64] [65]
-Overfull \hbox (4.73053pt too wide) in paragraph at lines 2799--2799
+ [64] [65] [66]
+Overfull \hbox (4.73053pt too wide) in paragraph at lines 2801--2801
 []            \TU/CourierNew(1)/m/n/10.95 INSERT INTO mappings (profile_id, act
 ion, mapped_key, threshold)[] 
  []
 
 
-Overfull \hbox (135.52559pt too wide) in paragraph at lines 2801--2802
+Overfull \hbox (135.52559pt too wide) in paragraph at lines 2803--2804
 \TU/TimesNewRoman(1)/m/n/10.95 όπως τα \TU/CourierNew(1)/m/n/10.95 migrate_lega
 cy_thresholds\TU/TimesNewRoman(1)/m/n/10.95 , \TU/CourierNew(1)/m/n/10.95 migra
 te_legacy_key_aliases \TU/TimesNewRoman(1)/m/n/10.95 και \TU/CourierNew(1)/m/n/
@@ -1869,235 +1870,235 @@ te_legacy_key_aliases \TU/TimesNewRoman(1)/m/n/10.95 και \TU/CourierNew(1)/m/
  []
 
 
-Overfull \hbox (2.53687pt too wide) in paragraph at lines 2801--2802
+Overfull \hbox (2.53687pt too wide) in paragraph at lines 2803--2804
 \TU/TimesNewRoman(1)/m/n/10.95 οι οποίοι εξασφαλίζουν την απρόσκοπτη μεταφορά π
 αλαιότερων δομών στη νέα κανονικοποιημένη μορφή
  []
 
-[66]
-Underfull \hbox (badness 10000) in paragraph at lines 2823--2825
+[67]
+Underfull \hbox (badness 10000) in paragraph at lines 2825--2827
 
  []
 
 
-Overfull \hbox (40.95795pt too wide) in paragraph at lines 2827--2828
+Overfull \hbox (40.95795pt too wide) in paragraph at lines 2829--2830
 []\TU/TimesNewRoman(1)/m/n/10.95 Για κάθε ενεργή αντιστοίχιση, η συνάρτηση \TU/
 CourierNew(1)/m/n/10.95 is_gesture_active(action, value, threshold)
  []
 
-[67] [68] [69] [70] [71]
-Overfull \hbox (10.12117pt too wide) in paragraph at lines 2933--2935
+[68] [69] [70] [71] [72]
+Overfull \hbox (10.12117pt too wide) in paragraph at lines 2935--2937
 []\TU/TimesNewRoman(1)/m/n/10.95 Κατά τη διάρκεια της δοκιμής, κάθε συμμετέχων 
 κλήθηκε να τερματίσει το πρώτο επίπεδο από το platformer
  []
 
-[72
+[73
 
 ]
 
-LaTeX Warning: Citation `laugwitz2008construction' on page 73 undefined on inpu
-t line 2941.
+LaTeX Warning: Citation `laugwitz2008construction' on page 74 undefined on inpu
+t line 2943.
 
-[73] [74] [75] [76]
-Package pgfplots info on input line 3174: Using 'lua backend=false' for axis: x
- coord trafo unsupported.
- [77]
-Package pgfplots info on input line 3218: Using 'lua backend=false' for axis: x
+[74] [75] [76] [77]
+Package pgfplots info on input line 3176: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
  [78]
-Package pgfplots info on input line 3262: Using 'lua backend=false' for axis: x
- coord trafo unsupported.
-Package pgfplots info on input line 3306: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 3220: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
  [79]
-Package pgfplots info on input line 3350: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 3264: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+Package pgfplots info on input line 3308: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
  [80]
-Package pgfplots info on input line 3394: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 3352: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
  [81]
-Package pgfplots info on input line 3438: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 3396: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
  [82]
-Package pgfplots info on input line 3482: Using 'lua backend=false' for axis: x
+Package pgfplots info on input line 3440: Using 'lua backend=false' for axis: x
  coord trafo unsupported.
- [83] [84]
-Overfull \hbox (2.63481pt too wide) in paragraph at lines 3529--3530
+ [83]
+Package pgfplots info on input line 3484: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [84] [85]
+Overfull \hbox (2.63481pt too wide) in paragraph at lines 3531--3532
 []\TU/TimesNewRoman(1)/b/n/10.95 Ελκυστικότητα και Καινοτομία \TU/TimesNewRoman
 (1)/m/n/10.95 (Βαρετή–Συναρπαστική, Αδιάφορη–Ενδιαφέρουσα, Συμβατική–
  []
 
 
-Overfull \hbox (13.42094pt too wide) in paragraph at lines 3533--3534
+Overfull \hbox (13.42094pt too wide) in paragraph at lines 3535--3536
 []\TU/TimesNewRoman(1)/b/n/10.95 Ευχρηστία και Σαφήνεια \TU/TimesNewRoman(1)/m/
 n/10.95 (Περίπλοκη–Εύκολη, Μπερδεμένη–Σαφής): Παρά τον τεχνολογικά προηγ-
  []
 
-[85]
+[86]
 File: UEQshortBenchmark.png Graphic file (type bmp)
 <UEQshortBenchmark.png>
- [86] [87] [88
+ [87] [88] [89
 
-] [89]
-Overfull \hbox (3.8717pt too wide) in paragraph at lines 3624--3625
+] [90]
+Overfull \hbox (3.8717pt too wide) in paragraph at lines 3628--3629
 []\TU/TimesNewRoman(1)/b/n/10.95 Βελτιστοποίηση Αποκρισιμότητας και Χρονικής Υσ
 τέρησης (Edge Computing Optimization):
  []
 
 
-Overfull \hbox (1.84976pt too wide) in paragraph at lines 3624--3625
+Overfull \hbox (1.84976pt too wide) in paragraph at lines 3628--3629
 \TU/TimesNewRoman(1)/m/n/10.95 Η περαιτέρω μεταγλώττιση και βελτιστοποίηση των 
 αλγορίθμων επεξεργασίας πλέγματος σε γλώσ-
  []
 
-[90] [91]
-Underfull \hbox (badness 1377) in paragraph at lines 3662--3663
+[91] [92]
+Underfull \hbox (badness 1377) in paragraph at lines 3667--3668
 []\TU/TimesNewRoman(1)/m/n/10.95 W. Reynolds, “Gaming (With) the Xbox Adaptive 
 Controller,” in \TU/TimesNewRoman(1)/m/it/10.95 Proceedings of the 20th
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3665--3666
+Underfull \hbox (badness 10000) in paragraph at lines 3670--3671
 []\TU/TimesNewRoman(1)/m/n/10.95 Microsoft, “Xbox Adaptive Controller,” Officia
 l Product Page, 2024. [Online].
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3665--3666
+Underfull \hbox (badness 10000) in paragraph at lines 3670--3671
 \TU/TimesNewRoman(1)/m/n/10.95 Available: $[][][][][] [] [] [] [][][] [] [][][]
 [] [] [][][] [] [][][][][][] [] [][][][][][][][][][][] [] [][][][][][][][][][][
 ] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+Underfull \hbox (badness 10000) in paragraph at lines 3673--3674
 []\TU/TimesNewRoman(1)/m/n/10.95 Associated Press, “New PlayStation Controller 
 Aims to Make
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+Underfull \hbox (badness 10000) in paragraph at lines 3673--3674
 \TU/TimesNewRoman(1)/m/n/10.95 Gaming Easier for People with Disabilities,” \TU
 /TimesNewRoman(1)/m/it/10.95 VOA News\TU/TimesNewRoman(1)/m/n/10.95 , Oct. 15,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+Underfull \hbox (badness 10000) in paragraph at lines 3673--3674
 \TU/TimesNewRoman(1)/m/n/10.95 2023. [Online]. Available: $[][][][][] [] [] [] 
 [][][] [] [][][][][][][] [] [][][] [] [] []
  []
 
 
-Overfull \hbox (173.44023pt too wide) in paragraph at lines 3668--3669
+Overfull \hbox (173.44023pt too wide) in paragraph at lines 3673--3674
 [][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
 ][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
 [][][][][][][][][][][][][][][][][][][][][][][][][] []
  []
 
 
-Underfull \hbox (badness 6063) in paragraph at lines 3671--3672
+Underfull \hbox (badness 6063) in paragraph at lines 3676--3677
 []\TU/TimesNewRoman(1)/m/n/10.95 Accessible Gaming, “Byowave Proteus Modular Co
 ntroller Kit – Lithos Kit,” Product
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3671--3672
+Underfull \hbox (badness 10000) in paragraph at lines 3676--3677
 \TU/TimesNewRoman(1)/m/n/10.95 Catalog, [Online]. Available: $[][][][][] [] [] 
 [] [][][][][][][][][][][][][][][][] [] [][] [] [][] [] [][][][][][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3677--3678
+Underfull \hbox (badness 10000) in paragraph at lines 3682--3683
 \TU/TimesNewRoman(1)/m/n/10.95 Media Release, [Online]. Available: $[][][][][] 
 [] [] [] [][][][][] [] [][][] [] [][] [] [][][][][][][][][][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+Underfull \hbox (badness 10000) in paragraph at lines 3685--3686
 []\TU/TimesNewRoman(1)/m/n/10.95 A. Corselli, “Meet HandProxy: A Digital, Voice
 -Controlled Hand that Aims
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+Underfull \hbox (badness 10000) in paragraph at lines 3685--3686
 \TU/TimesNewRoman(1)/m/n/10.95 to Enhance AR/VR,” \TU/TimesNewRoman(1)/m/it/10.
 95 Tech Briefs\TU/TimesNewRoman(1)/m/n/10.95 , Oct. 23, 2025. [Online]. Availab
 le:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+Underfull \hbox (badness 10000) in paragraph at lines 3685--3686
 [][][][][] [] [] [] [][][] [] [][][][][][][][][][] [] [][][] [] [][][][][][][][
 ][] [] [][][][][][][] [] [][][][][][][] []
  []
 
 
-Overfull \hbox (73.87433pt too wide) in paragraph at lines 3680--3681
+Overfull \hbox (73.87433pt too wide) in paragraph at lines 3685--3686
 [][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
 ][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
 [][][][][][][][][]$ 
  []
 
-[92
+[93
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 3683--3684
+Underfull \hbox (badness 10000) in paragraph at lines 3688--3689
 []\TU/TimesNewRoman(1)/m/n/10.95 G. Landgraf, “Adaptive Arcade: Library program
  makes videogames accessible to
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3683--3684
+Underfull \hbox (badness 10000) in paragraph at lines 3688--3689
 \TU/TimesNewRoman(1)/m/n/10.95 all,” \TU/TimesNewRoman(1)/m/it/10.95 American L
 ibraries Magazine\TU/TimesNewRoman(1)/m/n/10.95 , Nov. 3, 2025. [Online]. Avail
 able: $[][][][][] []
  []
 
 
-Underfull \hbox (badness 1226) in paragraph at lines 3692--3693
+Underfull \hbox (badness 1226) in paragraph at lines 3697--3698
 []\TU/TimesNewRoman(1)/m/n/10.95 Tobii AB, \TU/TimesNewRoman(1)/m/it/10.95 Tobi
 i Eye Tracking in Gaming and Assistive Technology: Technical Whitepaper\TU/Time
 sNewRoman(1)/m/n/10.95 .
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
+Underfull \hbox (badness 10000) in paragraph at lines 3727--3728
 []\TU/TimesNewRoman(1)/m/n/10.95 A. Jain, “All about images and their formats l
 ike YUV, RGB, HSL,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
+Underfull \hbox (badness 10000) in paragraph at lines 3727--3728
 \TU/TimesNewRoman(1)/m/n/10.95 HSV, BGR, binary, CMYK, RGBA and YIQ,” \TU/Times
 NewRoman(1)/m/it/10.95 Medium\TU/TimesNewRoman(1)/m/n/10.95 , Jul. 9, 2024.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
+Underfull \hbox (badness 10000) in paragraph at lines 3727--3728
 \TU/TimesNewRoman(1)/m/n/10.95 [Online]. Available: $[][][][][] [] [] [] [][][]
 [][][] [] [][][] [] [][][][][][][][][][][][][][][][][][][][][] []
  []
 
-[93]
-Underfull \hbox (badness 10000) in paragraph at lines 3725--3726
+[94]
+Underfull \hbox (badness 10000) in paragraph at lines 3730--3731
 []\TU/TimesNewRoman(1)/m/n/10.95 Google, “Face landmarker guide,” MediaPipe Sol
 utions, [Online]. Available: $[][][][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3725--3726
+Underfull \hbox (badness 10000) in paragraph at lines 3730--3731
 [] [] [][][][][][][][][][] [] [][][][][][] [] [][][] [] [][][][] [] [][][][][][
 ][][][] [] [][][][][][][][][] [] [][][][][][] [] [][][][] []
  []
 
-[94]
-Underfull \hbox (badness 1360) in paragraph at lines 3776--3777
+[95]
+Underfull \hbox (badness 1360) in paragraph at lines 3781--3782
 []\TU/TimesNewRoman(1)/m/n/10.95 C. Stephanidis, \TU/TimesNewRoman(1)/m/it/10.9
 5 User Interfaces for All: Concepts, Methods, and Tools\TU/TimesNewRoman(1)/m/n
 /10.95 . Lawrence Erlbaum
  []
 
-[95] (thesis.aux)
+[96] (thesis.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -2113,10 +2114,10 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  36709 strings out of 402987
  903658 string characters out of 5447903
- 1519224 words of memory out of 5000000
+ 1512224 words of memory out of 5000000
  64750 multiletter control sequences out of 15000+600000
  637553 words of font info for 179 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  84i,19n,117p,1441b,2488s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on thesis.xdv (108 pages, 2553020 bytes).
+Output written on thesis.xdv (109 pages, 2563552 bytes).
