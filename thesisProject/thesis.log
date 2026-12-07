@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.21)  31 OCT 2026 12:47
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.21)  7 DEC 2026 15:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -769,6 +769,151 @@ File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 tikz/libraries\tikzlibrarybabel.code.tex
 File: tikzlibrarybabel.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\pgf-pie.sty
+Package: pgf-pie 2022/06/14 v0.7 Some LaTeX macros for pie chart by using PGF/T
+ikz package.
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\tikzlibraryp
+ie.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.st
+y)
+\pgfpie@angleEnd=\dimen283
+\pgfpie@explodeLength=\count334
+\pgfpie@colorLength=\count335
+\pgfpie@sliceLength=\count336
+))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.st
+y
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+revision.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsc
+ore.code.tex
+\t@pgfplots@toka=\toks38
+\t@pgfplots@tokb=\toks39
+\t@pgfplots@tokc=\toks40
+\pgfplots@tmpa=\dimen284
+\c@pgfplots@coordindex=\count337
+\c@pgfplots@scanlineindex=\count338
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfpl
+otssysgeneric.code.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfp
+lotslibrary.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcom
+patib\pgfplotsoldpgfsupp_loader.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgfl
+ibraryfpu.code.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks41
+\t@pgf@tokb=\toks42
+\t@pgf@tokc=\toks43
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcom
+patib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotsutil.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststruc
+ture\pgfplotsliststructure.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststruc
+ture\pgfplotsliststructureext.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststruc
+ture\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count339
+)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststruc
+ture\pgfplotsmatrix.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\
+pgfplotstableshared.code.tex
+\c@pgfplotstable@counta=\count340
+\t@pgfplotstable@a=\toks44
+)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststruc
+ture\pgfplotsdeque.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotsbinary.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotsbinary.data.code.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotsutil.verb.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfl
+ibrarypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count341
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfli
+brarypgfplots.surfshading.pgfsys-xetex.def
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfli
+brarypgfplots.surfshading.pgfsys-dvipdfmx.def
+\c@pgfplotslibrarysurf@streamlen=\count342
+))))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotscolormap.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfp
+lotscolor.code.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotss
+tackedplots.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsp
+lothandlers.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsm
+eshplothandler.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsm
+eshplotimage.code.tex)))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+scaling.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsc
+oordprocessing.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+errorbars.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+markers.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotst
+icks.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.
+paths.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
+tikz/libraries\tikzlibrarydecorations.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmod
+uledecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen285
+\pgfdecoratedremainingdistance=\dimen286
+\pgfdecoratedinputsegmentcompleteddistance=\dimen287
+\pgfdecoratedinputsegmentremainingdistance=\dimen288
+\pgf@decorate@distancetomove=\dimen289
+\pgf@decorate@repeatstate=\count343
+\pgfdecorationsegmentamplitude=\dimen290
+\pgfdecorationsegmentlength=\dimen291
+)
+\tikz@lib@dec@box=\box70
+)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
+tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/deco
+rations\pgflibrarydecorations.pathmorphing.code.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
+tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/deco
+rations\pgflibrarydecorations.pathreplacing.code.tex))
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikz
+librarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count344
+\pgfplots@xmin@reg=\dimen292
+\pgfplots@xmax@reg=\dimen293
+\pgfplots@ymin@reg=\dimen294
+\pgfplots@ymax@reg=\dimen295
+\pgfplots@zmin@reg=\dimen296
+\pgfplots@zmax@reg=\dimen297
+)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
+tikz/libraries\tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgfl
+ibraryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjustbox.
 sty
 Package: adjustbox 2025/02/26 v1.3c Adjusting TeX boxes (trim, clip, ...)
@@ -780,10 +925,10 @@ Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
 x
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.t
 ex
-\XKV@toks=\toks38
-\XKV@tempa@toks=\toks39
+\XKV@toks=\toks45
+\XKV@tempa@toks=\toks46
 )
-\XKV@depth=\count334
+\XKV@depth=\count345
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
 ))
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjcalc.st
@@ -798,79 +943,79 @@ Package: trimclip 2025/02/21 v1.2a Trim and clip general TeX material
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/collectbox\collectbo
 x.sty
 Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
-\collectedbox=\box70
+\collectedbox=\box71
 )
-\tc@llx=\dimen283
-\tc@lly=\dimen284
-\tc@urx=\dimen285
-\tc@ury=\dimen286
+\tc@llx=\dimen298
+\tc@lly=\dimen299
+\tc@urx=\dimen300
+\tc@ury=\dimen301
 Package trimclip Info: Using driver 'tc-xetex.def'.
 
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\tc-xetex.d
 ef
 File: tc-xetex.def 2019/01/04 v2.2 Clipping driver for xetex
 ))
-\adjbox@Width=\dimen287
-\adjbox@Height=\dimen288
-\adjbox@Depth=\dimen289
-\adjbox@Totalheight=\dimen290
-\adjbox@pwidth=\dimen291
-\adjbox@pheight=\dimen292
-\adjbox@pdepth=\dimen293
-\adjbox@ptotalheight=\dimen294
+\adjbox@Width=\dimen302
+\adjbox@Height=\dimen303
+\adjbox@Depth=\dimen304
+\adjbox@Totalheight=\dimen305
+\adjbox@pwidth=\dimen306
+\adjbox@pheight=\dimen307
+\adjbox@pdepth=\dimen308
+\adjbox@ptotalheight=\dimen309
 
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/ifoddpage\ifoddpage.
 sty
 Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
-\c@checkoddpage=\count335
+\c@checkoddpage=\count346
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/varwidth\varwidth.st
 y
 Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
-\@vwid@box=\box71
-\sift@deathcycles=\count336
-\@vwid@loff=\dimen295
-\@vwid@roff=\dimen296
+\@vwid@box=\box72
+\sift@deathcycles=\count347
+\@vwid@loff=\dimen310
+\@vwid@roff=\dimen311
 )
 ==> First Aid for varwidth.sty applied!
 ) (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
-\TX@col@width=\dimen297
-\TX@old@table=\dimen298
-\TX@old@col=\dimen299
-\TX@target=\dimen300
-\TX@delta=\dimen301
-\TX@cols=\count337
-\TX@ftn=\toks40
+\TX@col@width=\dimen312
+\TX@old@table=\dimen313
+\TX@old@col=\dimen314
+\TX@target=\dimen315
+\TX@delta=\dimen316
+\TX@cols=\count348
+\TX@ftn=\toks47
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.st
 y
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip57
-\multirow@cntb=\count338
+\multirow@cntb=\count349
 \multirow@dima=\skip58
-\bigstrutjot=\dimen302
+\bigstrutjot=\dimen317
 ) (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count339
-\float@exts=\toks41
-\float@box=\box72
-\@float@everytoks=\toks42
-\@floatcapt=\box73
+\c@float@type=\count350
+\float@exts=\toks48
+\float@box=\box73
+\@float@everytoks=\toks49
+\@floatcapt=\box74
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfigure.
 sty
 Package: subfigure 2002/07/30 v2.1.4 subfigure package
 \subfigtopskip=\skip59
 \subfigcapskip=\skip60
-\subfigcaptopadj=\dimen303
+\subfigcaptopadj=\dimen318
 \subfigbottomskip=\skip61
-\subfigcapmargin=\dimen304
+\subfigcapmargin=\dimen319
 \subfiglabelskip=\skip62
-\c@subfigure=\count340
-\c@lofdepth=\count341
-\c@subtable=\count342
-\c@lotdepth=\count343
+\c@subfigure=\count351
+\c@lofdepth=\count352
+\c@subtable=\count353
+\c@lotdepth=\count354
 
 ****************************************
 * Local config file subfigure.cfg used *
@@ -881,27 +1026,50 @@ cfg)
 \subfig@top=\skip63
 \subfig@bottom=\skip64
 )
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikz
+librarypgfplots.polar.code.tex)
+(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.st
+y
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen320
+\lightrulewidth=\dimen321
+\cmidrulewidth=\dimen322
+\belowrulesep=\dimen323
+\belowbottomsep=\dimen324
+\aboverulesep=\dimen325
+\abovetopsep=\dimen326
+\cmidrulesep=\dimen327
+\cmidrulekern=\dimen328
+\defaultaddspace=\dimen329
+\@cmidla=\count355
+\@cmidlb=\count356
+\@aboverulesep=\dimen330
+\@belowrulesep=\dimen331
+\@thisruleclass=\count357
+\@lastruleclass=\count358
+\@thisrulewidth=\dimen332
+)
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/appendix\appendix.st
 y
 Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count344
-\c@@ppsavesec=\count345
-\c@@ppsaveapp=\count346
+\c@@pps=\count359
+\c@@ppsavesec=\count360
+\c@@ppsaveapp=\count361
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.st
 y
-\lst@mode=\count347
-\lst@gtempboxa=\box74
-\lst@token=\toks43
-\lst@length=\count348
-\lst@currlwidth=\dimen305
-\lst@column=\count349
-\lst@pos=\count350
-\lst@lostspace=\dimen306
-\lst@width=\dimen307
-\lst@newlines=\count351
-\lst@lineno=\count352
-\lst@maxwidth=\dimen308
+\lst@mode=\count362
+\lst@gtempboxa=\box75
+\lst@token=\toks50
+\lst@length=\count363
+\lst@currlwidth=\dimen333
+\lst@column=\count364
+\lst@pos=\count365
+\lst@lostspace=\dimen334
+\lst@width=\dimen335
+\lst@newlines=\count366
+\lst@lineno=\count367
+\lst@maxwidth=\dimen336
 
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.st
 y
@@ -909,9 +1077,9 @@ File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count353
-\lst@skipnumbers=\count354
-\lst@framebox=\box75
+\c@lstnumber=\count368
+\lst@skipnumbers=\count369
+\lst@framebox=\box76
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cf
 g
@@ -929,8 +1097,8 @@ Package: listings 2025/11/14 1.11b (Carsten Heinz)
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/changepage\changepag
 e.sty
 Package: changepage 2009/10/20 v1.0c check page and change page layout
-\c@cp@cntr=\count355
-\cp@tempcnt=\count356
+\c@cp@cntr=\count370
+\cp@tempcnt=\count371
 LaTeX Info: Redefining \checkoddpage on input line 59.
 )
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.st
@@ -955,7 +1123,7 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthL=\skip76
 \f@nch@widthC=\skip77
 \f@nch@widthR=\skip78
-\@temptokenb=\toks44
+\@temptokenb=\toks51
 ) (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
@@ -969,51 +1137,32 @@ Package: cite 2015/02/27  v 5.5
 y
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip79
-\enit@outerparindent=\dimen309
-\enit@toks=\toks45
-\enit@inbox=\box76
-\enit@count@id=\count357
-\enitdp@description=\count358
+\enit@outerparindent=\dimen337
+\enit@toks=\toks52
+\enit@inbox=\box77
+\enit@count@id=\count372
+\enitdp@description=\count373
 )
-(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
-tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex
-(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/
-tikz/libraries\tikzlibrarydecorations.code.tex
-(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmod
-uledecorations.code.tex
-\pgfdecoratedcompleteddistance=\dimen310
-\pgfdecoratedremainingdistance=\dimen311
-\pgfdecoratedinputsegmentcompleteddistance=\dimen312
-\pgfdecoratedinputsegmentremainingdistance=\dimen313
-\pgf@decorate@distancetomove=\dimen314
-\pgf@decorate@repeatstate=\count359
-\pgfdecorationsegmentamplitude=\dimen315
-\pgfdecorationsegmentlength=\dimen316
-)
-\tikz@lib@dec@box=\box77
-)
-(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/deco
-rations\pgflibrarydecorations.pathmorphing.code.tex))
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen317
-\captionmargin=\dimen318
-\caption@leftmargin=\dimen319
-\caption@rightmargin=\dimen320
-\caption@width=\dimen321
-\caption@indent=\dimen322
-\caption@parindent=\dimen323
-\caption@hangindent=\dimen324
+\caption@tempdima=\dimen338
+\captionmargin=\dimen339
+\caption@leftmargin=\dimen340
+\caption@rightmargin=\dimen341
+\caption@width=\dimen342
+\caption@indent=\dimen343
+\caption@parindent=\dimen344
+\caption@hangindent=\dimen345
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count360
-\c@continuedfloat=\count361
+\c@caption@flags=\count374
+\c@continuedfloat=\count375
 Package caption Info: changepage package is loaded.
-\caption@adjustwidth@hsize=\dimen325
-\caption@adjustwidth@linewidth=\dimen326
+\caption@adjustwidth@hsize=\dimen346
+\caption@adjustwidth@linewidth=\dimen347
 Package caption Info: float package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: subfigure package is loaded.
@@ -1030,12 +1179,12 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box78
 \beforetitleunit=\skip80
 \aftertitleunit=\skip81
-\ttl@plus=\dimen327
-\ttl@minus=\dimen328
-\ttl@toksa=\toks46
-\titlewidth=\dimen329
-\titlewidthlast=\dimen330
-\titlewidthfirst=\dimen331
+\ttl@plus=\dimen348
+\ttl@minus=\dimen349
+\ttl@toksa=\toks53
+\titlewidth=\dimen350
+\titlewidthlast=\dimen351
+\titlewidthfirst=\dimen352
 )
 
 Package fontspec Info: 
@@ -1072,36 +1221,30 @@ text;"
 
  (thesis.aux
 
-LaTeX Warning: Label `lugaresi2019mediapipe' multiply defined.
+LaTeX Warning: Label `fig:key_mapping' multiply defined.
 
 
-LaTeX Warning: Label `budiu2022fitts' multiply defined.
-
-
-LaTeX Warning: Label `soukupova2016real' multiply defined.
-
-
-LaTeX Warning: Label `lugaresi2019mediapipe' multiply defined.
+LaTeX Warning: Label `fig:ai_suggestion' multiply defined.
 
 )
 \openout1 = `thesis.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 100.
+LaTeX Font Info:    ... okay on input line 100.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1144,87 +1287,91 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 93.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 93.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 93.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 93.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 93.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 93.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 93.
-LaTeX Font Info:    Redeclaring math accent \check on input line 93.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 93.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 93.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 93.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 93.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 93.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 100.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 100.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 100.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 100.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 100.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 100.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 100.
+LaTeX Font Info:    Redeclaring math accent \check on input line 100.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 100.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 100.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 100.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 100.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 100.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 93.
+(Font)              `operators' in the math version `normal' on input line 100.
+
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 9
-3.
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 1
+00.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 93.
+(Font)              `operators' in the math version `bold' on input line 100.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-93.
+100.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 93.
+input line 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 93.
+ 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-93.
+100.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/Arial(0)/m/n on input line 93.
+(Font)                  OT1/cmss/m/n --> TU/Arial(0)/m/n on input line 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/m/n on input line 93.
-
+(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/m/n on input line 100
+.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 93.
+input line 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 93.
+e 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/Arial(0)/b/n on input line 93.
+(Font)                  OT1/cmss/bx/n --> TU/Arial(0)/b/n on input line 100.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/b/n on input line 93.
+(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/b/n on input line 100
+.
+LaTeX Info: Redefining \Upsilon on input line 100.
+LaTeX Info: Redefining \Omega on input line 100.
+LaTeX Info: Redefining \alpha on input line 100.
+LaTeX Info: Redefining \epsilon on input line 100.
+LaTeX Info: Redefining \eta on input line 100.
+LaTeX Info: Redefining \iota on input line 100.
+LaTeX Info: Redefining \rho on input line 100.
+LaTeX Info: Redefining \upsilon on input line 100.
+LaTeX Info: Redefining \omega on input line 100.
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-LaTeX Info: Redefining \Upsilon on input line 93.
-LaTeX Info: Redefining \Omega on input line 93.
-LaTeX Info: Redefining \alpha on input line 93.
-LaTeX Info: Redefining \epsilon on input line 93.
-LaTeX Info: Redefining \eta on input line 93.
-LaTeX Info: Redefining \iota on input line 93.
-LaTeX Info: Redefining \rho on input line 93.
-LaTeX Info: Redefining \upsilon on input line 93.
-LaTeX Info: Redefining \omega on input line 93.
-\c@lstlisting=\count362
+\c@lstlisting=\count376
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 File: Images/ihu-logo-gr.png Graphic file (type bmp)
 <Images/ihu-logo-gr.png>
-File: Images/Cover-Image-Placeholder.png Graphic file (type bmp)
-<Images/Cover-Image-Placeholder.png>
-LaTeX Font Info:    Trying to load font information for U+msa on input line 126
+File: Images/Cover-Image-Placeholder.png.png Graphic file (type bmp)
+<Images/Cover-Image-Placeholder.png.png>
+LaTeX Font Info:    Trying to load font information for U+msa on input line 133
 .
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 126
+LaTeX Font Info:    Trying to load font information for U+msb on input line 133
 .
 
 (C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -1233,7 +1380,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 [1
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 149--150
+Underfull \hbox (badness 10000) in paragraph at lines 156--157
 
  []
 
@@ -1246,36 +1393,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 149--150
 
 ] [4
 
-]
-Overfull \hbox (6.21803pt too wide) in paragraph at lines 198--202
-\TU/TimesNewRoman(1)/m/n/10.95 λόγηση του HorusAccess, ενός μη επεμβατικού συστ
-ήματος Υποστηρικτικής Αλληλεπίδρασης Ανθρώπου-
- []
-
-[5
+] [5
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 217--223
+Underfull \hbox (badness 10000) in paragraph at lines 216--222
 
- []
-
-
-Overfull \hbox (4.56157pt too wide) in paragraph at lines 226--244
-\TU/TimesNewRoman(1)/m/n/10.95 innovative, non-invasive Assistive Human-Compute
-r Interaction (HCI) system. The system was developed
- []
-
-
-Overfull \hbox (1.22966pt too wide) in paragraph at lines 226--244
-\TU/TimesNewRoman(1)/m/n/10.95 to provide full digital accessibility to individ
-uals with severe motor disabilities in the upper limbs, enabling
- []
-
-
-Overfull \hbox (4.20776pt too wide) in paragraph at lines 226--244
-\TU/TimesNewRoman(1)/m/n/10.95 Through the MediaPipe Face Mesh framework, the s
-ystem extracts $\OT1/cmr/m/n/10.95 478$ \TU/TimesNewRoman(1)/m/n/10.95 three-di
-mensional facial landmarks
  []
 
 [6
@@ -1298,24 +1420,24 @@ Overfull \hbox (39.19025pt too wide) in paragraph at lines 14--14
 \tf@lof=\write5
 \openout5 = `thesis.lof'.
 
- (thesis.lot)
+ (thesis.lot [10
+
+])
 \tf@lot=\write6
 \openout6 = `thesis.lot'.
 
- [10
-
-] [11
+ [11] [12
 
 ] [1
 
 ]
-Overfull \hbox (5.4232pt too wide) in paragraph at lines 374--375
+Overfull \hbox (5.4232pt too wide) in paragraph at lines 363--364
 []\TU/TimesNewRoman(1)/b/n/10.95 Προσομοίωση εντολών ελέγχου: \TU/TimesNewRoman
 (1)/m/n/10.95 Αντιστοίχιση (mapping) των αναγνωρισμένων κινήσεων σε πραγ-
  []
 
 [2]
-Overfull \hbox (5.46596pt too wide) in paragraph at lines 386--388
+Overfull \hbox (5.46596pt too wide) in paragraph at lines 375--377
 []\TU/TimesNewRoman(1)/b/n/10.95 Απόλυτα ανέπαφη αλληλεπίδραση (Touchless Inter
 action): \TU/TimesNewRoman(1)/m/n/10.95 Το σύστημα προσφέρει πλήρη έλεγχο
  []
@@ -1323,21 +1445,21 @@ action): \TU/TimesNewRoman(1)/m/n/10.95 Το σύστημα προσφέρει �
 [3] [4] [5
 
 ] [6] [7]
-Underfull \hbox (badness 10000) in paragraph at lines 526--526
+Underfull \hbox (badness 10000) in paragraph at lines 515--515
 []|\TU/TimesNewRoman(1)/b/n/10 Xbox Adaptive
  []
 
 File: picture1.png Graphic file (type bmp)
 <picture1.png>
 
-Underfull \hbox (badness 10000) in paragraph at lines 526--526
+Underfull \hbox (badness 10000) in paragraph at lines 515--515
 []|\TU/TimesNewRoman(1)/b/n/10 PlayStation
  []
 
 File: picture2.png Graphic file (type bmp)
 <picture2.png>
 
-Underfull \hbox (badness 10000) in paragraph at lines 526--526
+Underfull \hbox (badness 10000) in paragraph at lines 515--515
 []|\TU/TimesNewRoman(1)/b/n/10 ByoWave
  []
 
@@ -1346,45 +1468,45 @@ File: picture3.png Graphic file (type bmp)
 File: picture4.png Graphic file (type bmp)
 <picture4.png>
 
-Underfull \hbox (badness 10000) in paragraph at lines 526--526
+Underfull \hbox (badness 10000) in paragraph at lines 515--515
 []|\TU/TimesNewRoman(1)/b/n/10 Nintendo
  []
 
 File: picture5.png Graphic file (type bmp)
 <picture5.png>
 [8] [9]
-Overfull \hbox (1.91057pt too wide) in paragraph at lines 578--579
+Overfull \hbox (1.91057pt too wide) in paragraph at lines 567--568
  [][] 
  []
 
 
-Overfull \hbox (1.91057pt too wide) in paragraph at lines 629--630
+Overfull \hbox (1.91057pt too wide) in paragraph at lines 618--619
  [][] 
  []
 
 [10]
-Overfull \hbox (10.26471pt too wide) in paragraph at lines 634--635
+Overfull \hbox (10.26471pt too wide) in paragraph at lines 623--624
 \TU/TimesNewRoman(1)/m/n/10.95 βαθμό εξατομίκευσης και πλήρη αυτονομία ενεργοπο
 ίησης από τον παίκτη χωρίς περιττά καλώδια. Ωστόσο,
  []
 
 
-Overfull \hbox (13.81755pt too wide) in paragraph at lines 678--679
+Overfull \hbox (13.81755pt too wide) in paragraph at lines 667--668
  [][] 
  []
 
 [11]
-Overfull \hbox (26.72209pt too wide) in paragraph at lines 729--730
+Overfull \hbox (26.72209pt too wide) in paragraph at lines 718--719
  [][] 
  []
 
 
-Overfull \hbox (19.20305pt too wide) in paragraph at lines 775--776
+Overfull \hbox (19.20305pt too wide) in paragraph at lines 764--765
  [][] 
  []
 
 [12]
-Overfull \hbox (12.2349pt too wide) in paragraph at lines 784--786
+Overfull \hbox (12.2349pt too wide) in paragraph at lines 773--775
 []\TU/TimesNewRoman(1)/m/n/10.95 Σε αντίθεση με τις λύσεις υλικού, οι προσεγγίσ
 εις που βασίζονται αποκλειστικά σε λογισμικό (softwarebased
  []
@@ -1395,106 +1517,131 @@ File: picture6.png Graphic file (type bmp)
 File: picture7.png Graphic file (type bmp)
 <picture7.png>
 
-Underfull \hbox (badness 10000) in paragraph at lines 843--843
+Underfull \hbox (badness 10000) in paragraph at lines 832--832
 []|\TU/TimesNewRoman(1)/b/n/10 Tobii (eye
  []
 
 File: picture8.png Graphic file (type bmp)
 <picture8.png>
 [14] [15]
-Overfull \hbox (3.92326pt too wide) in paragraph at lines 910--911
+Overfull \hbox (3.92326pt too wide) in paragraph at lines 899--900
  [][] 
  []
 
-[16] [17]
-Overfull \hbox (0.61563pt too wide) in paragraph at lines 971--972
+[16] [17] [18]
+Overfull \hbox (0.61563pt too wide) in paragraph at lines 985--986
 []\TU/TimesNewRoman(1)/b/n/10.95 Αξιοποίηση Μοντέρνων Αλγορίθμων: \TU/TimesNewR
 oman(1)/m/n/10.95 Η χρήση ελαφρών μοντέλων Τεχνητής Νοημοσύνης (όπως
  []
 
-
-Overfull \hbox (1.92204pt too wide) in paragraph at lines 974--975
-\TU/TimesNewRoman(1)/m/n/10.95 δρομή των δεδομένων από την αρχική λήψη της εικό
-νας έως την τελική παραγωγή εντολών χειρισμού.[12] 
- []
-
-[18] [19]
+[19] [20]
 File: bgr.jpg Graphic file (type bmp)
 <bgr.jpg>
 File: rgb.jpg Graphic file (type bmp)
 <rgb.jpg>
- [20
+ [21
 
 ]
 File: face.png Graphic file (type bmp)
 <face.png>
- [21] [22]
-Underfull \hbox (badness 2158) in paragraph at lines 1195--1195
+ [22]
+
+LaTeX Warning: Citation `soukupova2016real' on page 23 undefined on input line 
+1188.
+
+[23]
+Underfull \hbox (badness 2158) in paragraph at lines 1209--1209
 []\TU/TimesNewRoman(1)/m/n/10.95 Σχήμα 3.3: |Γεωμετρικός υπολογισμός μορφολογία
 ς στόματος (οριζόντιο εύρος και κατακόρυφο
  []
 
-[23] [24
-
-] [25] [26] [27] [28] [29] [30
+[24] [25
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1466--1466
+
+LaTeX Warning: Citation `lugaresi2019mediapipe' on page 26 undefined on input l
+ine 1328.
+
+
+LaTeX Warning: Citation `vaswani2017attention' on page 26 undefined on input li
+ne 1336.
+
+
+LaTeX Warning: Citation `vaswani2017attention' on page 26 undefined on input li
+ne 1338.
+
+[26] [27] [28]
+
+LaTeX Warning: Citation `fitts1954information' on page 29 undefined on input li
+ne 1393.
+
+
+LaTeX Warning: Citation `soukoreff2004fitts' on page 29 undefined on input line
+ 1393.
+
+
+LaTeX Warning: Citation `soukoreff2004fitts' on page 29 undefined on input line
+ 1397.
+
+[29] [30] [31
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 1479--1479
 []|\TU/TimesNewRoman(1)/m/n/10.95 Ανίχνευση Εκφράσεων
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1467--1467
+Underfull \hbox (badness 10000) in paragraph at lines 1480--1480
 []|\TU/TimesNewRoman(1)/m/n/10.95 Αυτόματη Παραμετρο-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1469--1469
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1482
 []|\TU/TimesNewRoman(1)/m/n/10.95 Παράκαμψη Ελέγχου
  []
 
 
-Underfull \hbox (badness 1668) in paragraph at lines 1469--1469
+Underfull \hbox (badness 1668) in paragraph at lines 1482--1482
 []|\TU/TimesNewRoman(1)/m/n/10.95 Αναστολή αυτόματου ελέγχου σε περί-
  []
 
-[31] [32
+[32] [33
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1561--1561
+Underfull \hbox (badness 10000) in paragraph at lines 1574--1574
 []|\TU/TimesNewRoman(1)/b/n/10.95 Κατηγορία (ISO/IEC
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1562--1562
+Underfull \hbox (badness 10000) in paragraph at lines 1575--1575
 []|\TU/TimesNewRoman(1)/m/n/10.95 Απόδοση & Χρονική
  []
 
 
-Underfull \hbox (badness 7851) in paragraph at lines 1564--1564
+Underfull \hbox (badness 7851) in paragraph at lines 1577--1577
 []|\TU/TimesNewRoman(1)/m/n/10.95 Αξιοπιστία & Στιβαρό-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1565--1565
+Underfull \hbox (badness 10000) in paragraph at lines 1578--1578
 []|\TU/TimesNewRoman(1)/m/n/10.95 Σχεδίαση χωρίς αποκλεισμούς, []\TU/TimesNewRo
 man(0)/m/n/10.95 Dark
  []
 
-[33] [34]
-Overfull \hbox (5.0017pt too wide) in paragraph at lines 1691--1692
+[34] [35]
+Overfull \hbox (5.0017pt too wide) in paragraph at lines 1704--1705
 []\TU/TimesNewRoman(1)/m/n/10.95 Στην καρδιά του συστήματος βρίσκεται το Υποσύσ
 τημα Αντίληψης και Τεχνητής Νοημοσύνης (Perception
  []
 
 
-Overfull \hbox (0.93382pt too wide) in paragraph at lines 1691--1692
+Overfull \hbox (0.93382pt too wide) in paragraph at lines 1704--1705
 \TU/TimesNewRoman(1)/m/n/10.95 & AI Engine). Το υποσύστημα αυτό παραλαμβάνει τα
  προεπεξεργασμένα δεδομένα και εφαρμόζει προηγ-
  []
 
-[35]
-Overfull \hbox (2.38632pt too wide) in paragraph at lines 1695--1696
+[36]
+Overfull \hbox (2.38632pt too wide) in paragraph at lines 1708--1709
 []\TU/TimesNewRoman(1)/m/n/10.95 Τέλος, το ανώτατο επίπεδο απαρτίζεται από το Υ
 ποσύστημα Διεπαφής Χρήστη και Εξόδου (User Interface
  []
@@ -1520,158 +1667,437 @@ Missing character: There is no m in font nullfont!
 Missing character: There is no e in font nullfont!
 Missing character: There is no n in font nullfont!
 Missing character: There is no t in font nullfont!
-[36] [37] [38] [39] [40]
-Overfull \hbox (4.0919pt too wide) in paragraph at lines 1957--1962
+[37] [38] [39] [40] [41]
+Package pgfplots info on input line 2020: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+Package pgfplots info on input line 2056: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+Package pgfplots info on input line 2092: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+
+
+LaTeX Warning: Reference `fig:gesture_success_chart' on page 42 undefined on in
+put line 2105.
+
+[42] [43] [44]
+Package pgfplots info on input line 2167: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [45] [46
+
+]
+Overfull \hbox (4.0919pt too wide) in paragraph at lines 2215--2220
 []\TU/TimesNewRoman(1)/m/n/10.95 Επιπλέον, στο κεφάλαιο αυτό αναλύεται η δομή α
 ποθήκευσης δεδομένων μέσω της τοπικής βάσης []\TU/TimesNewRoman(0)/m/n/10.95 SQ
 Lite[]\TU/TimesNewRoman(1)/m/n/10.95 ,
  []
 
-[41
+[47
 
-] [42] [43]
-(C:\Users\aggeliki\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.st
-y
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-) [44] [45] [46] [47]
-Overfull \hbox (3.21414pt too wide) in paragraph at lines 2181--2182
-[]\TU/TimesNewRoman(1)/m/n/10.95 Για τη βελτιστοποίηση της εμπειρίας χρήστη ([]
-\TU/TimesNewRoman(0)/m/n/10.95 UX[]\TU/TimesNewRoman(1)/m/n/10.95 ) και της οπτ
-ικής προσβασιμότητας, το σύστημα εμπλου-
+] [48] [49]
+Underfull \hbox (badness 10000) in paragraph at lines 2303--2303
+[]|\TU/TimesNewRoman(1)/m/n/10 Διαχείριση δείκτη και εστίασης σε περιβάλλοντα
  []
 
-[48] [49]
-Overfull \hbox (140.76175pt too wide) in paragraph at lines 2240--2241
-[][][][][][][][][][][][][][][][][][][][][][][]  
- []
+[50
 
-[50] [51] [52]
-Missing character: There is no ❌ in font Courier New/OT:script=grek;language=df
+]
+Missing character: There is no 😮 in font Courier New/OT:script=grek;language=df
 lt;!
-[53] [54] [55] [56]
-File: userInterface.png Graphic file (type bmp)
-<userInterface.png>
+Missing character: There is no 😊 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 👁 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
 
-Overfull \hbox (5.1121pt too wide) in paragraph at lines 2518--2519
-\TU/TimesNewRoman(1)/m/n/10.95 σκοτεινό θέμα (\TU/CourierNew(1)/m/n/10.95 ctk.s
-et_appearance_mode("Dark")\TU/TimesNewRoman(1)/m/n/10.95 ) και ρυθμίζεται το κε
-ντρικό σύστημα
+Overfull \hbox (57.29904pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "left_eye_blink", "Αριστερό Βλέφαρο 👁️", 
+"Αριστερό Βλέφαρο", "below", 0.012,[] 
+ []
+
+Missing character: There is no 👁 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
+
+Overfull \hbox (11.30159pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "right_eye_blink", "Δεξί Βλέφαρο 👁️", "Δε
+ξί Βλέφαρο", "below", 0.012,[] 
+ []
+
+[51]
+Missing character: There is no 😲 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 😠 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 👈 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 👉 in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 😗 in font Courier New/OT:script=grek;language=df
+lt;!
+
+Overfull \hbox (39.77618pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "lips_pucker", "Χείλη Μπροστά (O) 😗", "Χε
+ίλη Μπροστά (O)", "above", 0.28,[] 
+ []
+
+Missing character: There is no 🐽 in font Courier New/OT:script=grek;language=df
+lt;!
+
+Overfull \hbox (11.30157pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "nose_scrunch", "Σούφρωμα Μύτης 🐽", "Σούφ
+ρωμα Μύτης", "below", 0.07,[] 
+ []
+
+Missing character: There is no 😤 in font Courier New/OT:script=grek;language=df
+lt;!
+
+Overfull \hbox (37.58583pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "cheek_puff", "Φούσκωμα Μάγουλων 😤", "Φού
+σκωμα Μάγουλων", "above", 0.15,[] 
+ []
+
+Missing character: There is no ⬆ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ⬇ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ⬅ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
+
+Overfull \hbox (4.7305pt too wide) in paragraph at lines 2394--2394
+[]        \TU/CourierNew(1)/m/n/10.95 "head_left", "Κεφάλι Αριστερά ⬅️", "Κεφάλ
+ι Αριστερά", "above", 0.06,[] 
+ []
+
+Missing character: There is no ➡ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no ️ in font Courier New/OT:script=grek;language=df
+lt;!
+Missing character: There is no 🔄 in font Courier New/OT:script=grek;language=df
+lt;!
+[52] [53]
+Overfull \hbox (68.25089pt too wide) in paragraph at lines 2470--2470
+[]    \TU/CourierNew(1)/m/n/10.95 HEAD_METRICS = ("head_up", "head_down", "head
+_left", "head_right", "head_roll")[] 
+ []
+
+[54] [55]
+Overfull \hbox (18.07785pt too wide) in paragraph at lines 2545--2546
+[]\TU/TimesNewRoman(1)/m/n/10.95 Τις προτροπές του συστήματος τεχνητής νοημοσύν
+ης ([]\TU/TimesNewRoman(0)/m/n/10.95 AI prompt[]\TU/TimesNewRoman(1)/m/n/10.95 
+, μέσω του \TU/CourierNew(1)/m/n/10.95 AVAILABLE_MOTIONS\TU/TimesNewRoman(1)/m/
+n/10.95 ). 
  []
 
 
-Overfull \hbox (61.56058pt too wide) in paragraph at lines 2520--2521
-\TU/TimesNewRoman(1)/m/n/10.95 πλάτους 320 []\TU/TimesNewRoman(0)/m/n/10.95 pix
-els []\TU/TimesNewRoman(1)/m/n/10.95 με απενεργοποιημένη την αυτόματη προσαρμογ
-ή μεγέθους (\TU/CourierNew(1)/m/n/10.95 grid_propagate(False)\TU/TimesNewRoman(
-1)/m/n/10.95 ).
- []
-
-[57]
-Overfull \hbox (11.21542pt too wide) in paragraph at lines 2528--2529
-[]\TU/TimesNewRoman(1)/m/n/10.95 Για τη μεγιστοποίηση της προσβασιμότητας, η δι
-επαφή διαθέτει κουμπιά μεγάλου μεγέθους (\TU/CourierNew(1)/m/n/10.95 height=50-
-
+Overfull \hbox (55.14012pt too wide) in paragraph at lines 2546--2547
+[]\TU/TimesNewRoman(1)/m/n/10.95 Τις προκαθορισμένες τιμές κατωφλίων ενεργοποίη
+σης ([]\TU/TimesNewRoman(0)/m/n/10.95 threshold defaults[]\TU/TimesNewRoman(1)/
+m/n/10.95 , μέσω του \TU/CourierNew(1)/m/n/10.95 default_threshold\TU/TimesNewR
+oman(1)/m/n/10.95 ). 
  []
 
 
-Overfull \hbox (3.32196pt too wide) in paragraph at lines 2528--2529
-\TU/CourierNew(1)/m/n/10.95 -55px\TU/TimesNewRoman(1)/m/n/10.95 ) για εύκολη στ
-όχευση, ενώ παράλληλα ενσωματώνει λειτουργία μαγνητικής προσκόλλησης ([]\TU/Tim
-esNewRoman(0)/m/n/10.95 mag-
+Overfull \hbox (10.26442pt too wide) in paragraph at lines 2550--2551
+[]\TU/TimesNewRoman(1)/m/n/10.95 Οι παραμέτροι αυτοί συνδέονται μέσω της δομής 
+[]\TU/TimesNewRoman(0)/m/n/10.95 active_mappings []\TU/TimesNewRoman(1)/m/n/10.
+95 (\TU/CourierNew(1)/m/n/10.95 {motion: {key, threshold}}\TU/TimesNewRoman(1)/
+m/n/10.95 ),
  []
 
-File: diaxeirishprofile.png Graphic file (type bmp)
-<diaxeirishprofile.png>
+
+Overfull \hbox (3.06973pt too wide) in paragraph at lines 2554--2557
+\TU/TimesNewRoman(1)/m/n/10.95 Οι χειροκίνητοι επεξεργαστές προστατεύουν την υφ
+ιστάμενη αντιστοίχιση του αριστερού κλικ ([]\TU/TimesNewRoman(0)/m/n/10.95 left
+_click[]\TU/TimesNewRoman(1)/m/n/10.95 )
+ []
+
+[56] [57]
+Overfull \hbox (66.06052pt too wide) in paragraph at lines 2617--2617
+[]    \TU/CourierNew(1)/m/n/10.95 if lowered in LAUNCHER_NAMES or os.path.split
+ext(lowered)[0] in LAUNCHER_NAMES:[] 
+ []
+
 [58]
+Overfull \hbox (30.20778pt too wide) in paragraph at lines 2648--2650
+\TU/TimesNewRoman(1)/m/n/10.95 και ρυθμίζει το κεντρικό σύστημα πλέγματος ([]\T
+U/TimesNewRoman(0)/m/n/10.95 Grid Layout[]\TU/TimesNewRoman(1)/m/n/10.95 ). Με 
+τη χρήση της \TU/CourierNew(1)/m/n/10.95 grid_columnconfigure(1,
+ []
+
+[59]
+File: basicui.png Graphic file (type bmp)
+<basicui.png>
+ [60]
+Overfull \hbox (54.91302pt too wide) in paragraph at lines 2678--2680
+\TU/TimesNewRoman(1)/m/n/10.95 ανάγκη επαναρύθμισης των επιλογών σε κάθε αλλαγή
+ παιχνιδιού. Μέσω του παραθύρου \TU/CourierNew(1)/m/n/10.95 ProfileReviewWindow
+\TU/TimesNewRoman(1)/m/n/10.95 ,
+ []
+
+File: profile.png Graphic file (type bmp)
+<profile.png>
 File: eisagwghKinhshs.png Graphic file (type bmp)
 <eisagwghKinhshs.png>
- [59]
+[61]
+File: eisagwghKinhshsEpilogh.png Graphic file (type bmp)
+<eisagwghKinhshsEpilogh.png>
+ [62]
 File: horusAi.png Graphic file (type bmp)
 <horusAi.png>
- [60]
-File: Aisuggestion.png Graphic file (type bmp)
-<Aisuggestion.png>
- [61] [62] [63]
-Overfull \hbox (10.12117pt too wide) in paragraph at lines 2597--2599
+File: horusAifinal.png Graphic file (type bmp)
+<horusAifinal.png>
+ [63] [64] [65]
+Overfull \hbox (4.73053pt too wide) in paragraph at lines 2799--2799
+[]            \TU/CourierNew(1)/m/n/10.95 INSERT INTO mappings (profile_id, act
+ion, mapped_key, threshold)[] 
+ []
+
+
+Overfull \hbox (135.52559pt too wide) in paragraph at lines 2801--2802
+\TU/TimesNewRoman(1)/m/n/10.95 όπως τα \TU/CourierNew(1)/m/n/10.95 migrate_lega
+cy_thresholds\TU/TimesNewRoman(1)/m/n/10.95 , \TU/CourierNew(1)/m/n/10.95 migra
+te_legacy_key_aliases \TU/TimesNewRoman(1)/m/n/10.95 και \TU/CourierNew(1)/m/n/
+10.95 migrate_legacy_action_aliases\TU/TimesNewRoman(1)/m/n/10.95 ),
+ []
+
+
+Overfull \hbox (2.53687pt too wide) in paragraph at lines 2801--2802
+\TU/TimesNewRoman(1)/m/n/10.95 οι οποίοι εξασφαλίζουν την απρόσκοπτη μεταφορά π
+αλαιότερων δομών στη νέα κανονικοποιημένη μορφή
+ []
+
+[66]
+Underfull \hbox (badness 10000) in paragraph at lines 2823--2825
+
+ []
+
+
+Overfull \hbox (40.95795pt too wide) in paragraph at lines 2827--2828
+[]\TU/TimesNewRoman(1)/m/n/10.95 Για κάθε ενεργή αντιστοίχιση, η συνάρτηση \TU/
+CourierNew(1)/m/n/10.95 is_gesture_active(action, value, threshold)
+ []
+
+[67] [68] [69] [70] [71]
+Overfull \hbox (10.12117pt too wide) in paragraph at lines 2933--2935
 []\TU/TimesNewRoman(1)/m/n/10.95 Κατά τη διάρκεια της δοκιμής, κάθε συμμετέχων 
 κλήθηκε να τερματίσει το πρώτο επίπεδο από το platformer
  []
 
-[64
+[72
 
 ]
 
-LaTeX Warning: Citation `laugwitz2008construction' on page 65 undefined on inpu
-t line 2605.
+LaTeX Warning: Citation `laugwitz2008construction' on page 73 undefined on inpu
+t line 2941.
 
-[65] [66
-
-] [67]
-Overfull \hbox (25.68257pt too wide) in paragraph at lines 2672--2673
-[]\TU/TimesNewRoman(1)/b/n/10.95 Αρχιτεκτονική Πολλαπλών Καναλιών & Πλαισίου Εν
-τολών (Context-Aware Command Mapping):
+[73] [74] [75] [76]
+Package pgfplots info on input line 3174: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [77]
+Package pgfplots info on input line 3218: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [78]
+Package pgfplots info on input line 3262: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+Package pgfplots info on input line 3306: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [79]
+Package pgfplots info on input line 3350: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [80]
+Package pgfplots info on input line 3394: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [81]
+Package pgfplots info on input line 3438: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [82]
+Package pgfplots info on input line 3482: Using 'lua backend=false' for axis: x
+ coord trafo unsupported.
+ [83] [84]
+Overfull \hbox (2.63481pt too wide) in paragraph at lines 3529--3530
+[]\TU/TimesNewRoman(1)/b/n/10.95 Ελκυστικότητα και Καινοτομία \TU/TimesNewRoman
+(1)/m/n/10.95 (Βαρετή–Συναρπαστική, Αδιάφορη–Ενδιαφέρουσα, Συμβατική–
  []
 
 
-Overfull \hbox (3.8717pt too wide) in paragraph at lines 2674--2675
+Overfull \hbox (13.42094pt too wide) in paragraph at lines 3533--3534
+[]\TU/TimesNewRoman(1)/b/n/10.95 Ευχρηστία και Σαφήνεια \TU/TimesNewRoman(1)/m/
+n/10.95 (Περίπλοκη–Εύκολη, Μπερδεμένη–Σαφής): Παρά τον τεχνολογικά προηγ-
+ []
+
+[85]
+File: UEQshortBenchmark.png Graphic file (type bmp)
+<UEQshortBenchmark.png>
+ [86] [87] [88
+
+] [89]
+Overfull \hbox (3.8717pt too wide) in paragraph at lines 3624--3625
 []\TU/TimesNewRoman(1)/b/n/10.95 Βελτιστοποίηση Αποκρισιμότητας και Χρονικής Υσ
 τέρησης (Edge Computing Optimization):
  []
 
 
-Overfull \hbox (1.84976pt too wide) in paragraph at lines 2674--2675
+Overfull \hbox (1.84976pt too wide) in paragraph at lines 3624--3625
 \TU/TimesNewRoman(1)/m/n/10.95 Η περαιτέρω μεταγλώττιση και βελτιστοποίηση των 
 αλγορίθμων επεξεργασίας πλέγματος σε γλώσ-
  []
 
-[68] [69]
-Underfull \hbox (badness 1377) in paragraph at lines 2709--2710
+[90] [91]
+Underfull \hbox (badness 1377) in paragraph at lines 3662--3663
 []\TU/TimesNewRoman(1)/m/n/10.95 W. Reynolds, “Gaming (With) the Xbox Adaptive 
 Controller,” in \TU/TimesNewRoman(1)/m/it/10.95 Proceedings of the 20th
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2733--2734
+Underfull \hbox (badness 10000) in paragraph at lines 3665--3666
+[]\TU/TimesNewRoman(1)/m/n/10.95 Microsoft, “Xbox Adaptive Controller,” Officia
+l Product Page, 2024. [Online].
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3665--3666
+\TU/TimesNewRoman(1)/m/n/10.95 Available: $[][][][][] [] [] [] [][][] [] [][][]
+[] [] [][][] [] [][][][][][] [] [][][][][][][][][][][] [] [][][][][][][][][][][
+] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+[]\TU/TimesNewRoman(1)/m/n/10.95 Associated Press, “New PlayStation Controller 
+Aims to Make
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+\TU/TimesNewRoman(1)/m/n/10.95 Gaming Easier for People with Disabilities,” \TU
+/TimesNewRoman(1)/m/it/10.95 VOA News\TU/TimesNewRoman(1)/m/n/10.95 , Oct. 15,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3668--3669
+\TU/TimesNewRoman(1)/m/n/10.95 2023. [Online]. Available: $[][][][][] [] [] [] 
+[][][] [] [][][][][][][] [] [][][] [] [] []
+ []
+
+
+Overfull \hbox (173.44023pt too wide) in paragraph at lines 3668--3669
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][][][][][][][][][][][][][][][][][] []
+ []
+
+
+Underfull \hbox (badness 6063) in paragraph at lines 3671--3672
+[]\TU/TimesNewRoman(1)/m/n/10.95 Accessible Gaming, “Byowave Proteus Modular Co
+ntroller Kit – Lithos Kit,” Product
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3671--3672
+\TU/TimesNewRoman(1)/m/n/10.95 Catalog, [Online]. Available: $[][][][][] [] [] 
+[] [][][][][][][][][][][][][][][][] [] [][] [] [][] [] [][][][][][][] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3677--3678
+\TU/TimesNewRoman(1)/m/n/10.95 Media Release, [Online]. Available: $[][][][][] 
+[] [] [] [][][][][] [] [][][] [] [][] [] [][][][][][][][][][][] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+[]\TU/TimesNewRoman(1)/m/n/10.95 A. Corselli, “Meet HandProxy: A Digital, Voice
+-Controlled Hand that Aims
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+\TU/TimesNewRoman(1)/m/n/10.95 to Enhance AR/VR,” \TU/TimesNewRoman(1)/m/it/10.
+95 Tech Briefs\TU/TimesNewRoman(1)/m/n/10.95 , Oct. 23, 2025. [Online]. Availab
+le:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3680--3681
+[][][][][] [] [] [] [][][] [] [][][][][][][][][][] [] [][][] [] [][][][][][][][
+][] [] [][][][][][][] [] [][][][][][][] []
+ []
+
+
+Overfull \hbox (73.87433pt too wide) in paragraph at lines 3680--3681
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][
+][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]
+[][][][][][][][][]$ 
+ []
+
+[92
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 3683--3684
+[]\TU/TimesNewRoman(1)/m/n/10.95 G. Landgraf, “Adaptive Arcade: Library program
+ makes videogames accessible to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3683--3684
+\TU/TimesNewRoman(1)/m/n/10.95 all,” \TU/TimesNewRoman(1)/m/it/10.95 American L
+ibraries Magazine\TU/TimesNewRoman(1)/m/n/10.95 , Nov. 3, 2025. [Online]. Avail
+able: $[][][][][] []
+ []
+
+
+Underfull \hbox (badness 1226) in paragraph at lines 3692--3693
+[]\TU/TimesNewRoman(1)/m/n/10.95 Tobii AB, \TU/TimesNewRoman(1)/m/it/10.95 Tobi
+i Eye Tracking in Gaming and Assistive Technology: Technical Whitepaper\TU/Time
+sNewRoman(1)/m/n/10.95 .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
 []\TU/TimesNewRoman(1)/m/n/10.95 A. Jain, “All about images and their formats l
 ike YUV, RGB, HSL,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2733--2734
+Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
 \TU/TimesNewRoman(1)/m/n/10.95 HSV, BGR, binary, CMYK, RGBA and YIQ,” \TU/Times
 NewRoman(1)/m/it/10.95 Medium\TU/TimesNewRoman(1)/m/n/10.95 , Jul. 9, 2024.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2733--2734
+Underfull \hbox (badness 10000) in paragraph at lines 3722--3723
 \TU/TimesNewRoman(1)/m/n/10.95 [Online]. Available: $[][][][][] [] [] [] [][][]
 [][][] [] [][][] [] [][][][][][][][][][][][][][][][][][][][][] []
  []
 
-[70
-
-]
-Underfull \hbox (badness 10000) in paragraph at lines 2736--2737
-[]\TU/TimesNewRoman(1)/m/n/10.95 Google, “Face landmarker guide,” \TU/TimesNewR
-oman(1)/m/it/10.95 MediaPipe Solutions\TU/TimesNewRoman(1)/m/n/10.95 , [Online]
-. Available: $[][][][][] []
+[93]
+Underfull \hbox (badness 10000) in paragraph at lines 3725--3726
+[]\TU/TimesNewRoman(1)/m/n/10.95 Google, “Face landmarker guide,” MediaPipe Sol
+utions, [Online]. Available: $[][][][][] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2736--2737
+Underfull \hbox (badness 10000) in paragraph at lines 3725--3726
 [] [] [][][][][][][][][][] [] [][][][][][] [] [][][] [] [][][][] [] [][][][][][
 ][][][] [] [][][][][][][][][] [] [][][][][][] [] [][][][] []
  []
 
-
-Underfull \hbox (badness 1215) in paragraph at lines 2757--2758
-[]\TU/TimesNewRoman(1)/m/n/10.95 A. Vaswani, N. Shazeer, N. Parmar, J. Uszkorei
-t, L. Jones, A. N. Gomez, Ł. Kaiser, and
+[94]
+Underfull \hbox (badness 1360) in paragraph at lines 3776--3777
+[]\TU/TimesNewRoman(1)/m/n/10.95 C. Stephanidis, \TU/TimesNewRoman(1)/m/it/10.9
+5 User Interfaces for All: Concepts, Methods, and Tools\TU/TimesNewRoman(1)/m/n
+/10.95 . Lawrence Erlbaum
  []
 
-[71] [72] [73] [74
-
-] (thesis.aux)
+[95] (thesis.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -1685,12 +2111,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 26483 strings out of 402987
- 559741 string characters out of 5447903
- 1319012 words of memory out of 5000000
- 54657 multiletter control sequences out of 15000+600000
- 637705 words of font info for 178 fonts, out of 8000000 for 9000
+ 36709 strings out of 402987
+ 903658 string characters out of 5447903
+ 1519224 words of memory out of 5000000
+ 64750 multiletter control sequences out of 15000+600000
+ 637553 words of font info for 179 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 84i,15n,117p,1441b,1842s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,19n,117p,1441b,2488s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on thesis.xdv (86 pages, 2034456 bytes).
+Output written on thesis.xdv (108 pages, 2553020 bytes).
